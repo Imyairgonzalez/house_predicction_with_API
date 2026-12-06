@@ -1,5 +1,5 @@
-# 🏡 [House Prediction ]
-
+# 🏡 House Prediction 
+![House_Prediction ](https://github.com/Imyairgonzalez/house_predicction_with_API/blob/3ed8c45fccf7b8603757cf94639ef780f052e4dc/3.png)
 In this repository build a linear regresion to predict the price of the house based on the numbrs of bedrooms and the sqft.
 
 ## 🛠️ Tecnologías
@@ -41,7 +41,8 @@ Documentación interactiva disponible en: `http://127.0.0.1/predict`
 
 ## 🔌 Individual Predict or Batch.
 
-![Individual Prediction ]()
+
+![Individual Prediction ](https://github.com/Imyairgonzalez/house_predicction_with_API/blob/3ed8c45fccf7b8603757cf94639ef780f052e4dc/1.png)
 
 
 
@@ -53,6 +54,8 @@ Documentación interactiva disponible en: `http://127.0.0.1/predict`
 }
 ```
 
+![Batch Prediction ](https://github.com/Imyairgonzalez/house_predicction_with_API/blob/3ed8c45fccf7b8603757cf94639ef780f052e4dc/2.png)
+
 **Salida (`Response`):**
 ```json
 {
@@ -60,4 +63,4 @@ Documentación interactiva disponible en: `http://127.0.0.1/predict`
 }
 ```
 
-![Batch Prediction ]()
+
